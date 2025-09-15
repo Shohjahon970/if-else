@@ -168,4 +168,4 @@ using namespace std;
 //     else
 //         cout<<"These numbers are divisible";
 //     return 0;
-// }
+//}
